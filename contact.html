@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Chinese Delight</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Karla:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="js/app.js" defer></script>
+</head>
+<body>
+<header class="site-header"><a class="brand" href="index.html">Chinese Delight</a><button id="menu-btn" class="btn" aria-label="Toggle menu" aria-expanded="false">Menu</button><nav id="nav" class="nav"><ul><li><a href="index.html">Home</a></li><li><a href="about.html">About</a></li><li><a href="menu.html">Menu</a></li><li><a href="contact.html">Contact</a></li></ul><button id="theme-btn" class="btn" aria-label="Toggle dark mode">Dark mode</button></nav></header>
+<main>
+<section>
+<h1>Reserve a table</h1>
+<form id="contact-form" novalidate>
+<label for="name">Name</label>
+<input type="text" id="name" name="name" required>
+<label for="email">Email</label>
+<input type="email" id="email" name="email" required>
+<label for="guests">Guests</label>
+<select id="guests" name="guests" required>
+<option value="">Choose</option><option>1-2</option><option>3-5</option><option>6+</option>
+</select>
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="4" required></textarea>
+<button type="submit" class="btn btn-primary">Send request</button>
+<p id="form-msg" role="alert"></p>
+</form>
+</section>
+</main>
+<footer class="site-footer"><p>&copy; <span id="year">2026</span> Chinese Delight. Islamabad, Pakistan.</p><button id="top-btn" class="btn">Back to top</button></footer>
+</body>
+</html>
