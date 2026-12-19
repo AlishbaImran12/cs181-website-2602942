@@ -28,3 +28,27 @@ a:active{color:var(--text)}
 .btn:hover,.btn:focus{background:var(--gold);color:#2a1a14}
 .btn-primary{background:var(--red);color:#fff;border-color:var(--red)}
 a.btn-primary:link,a.btn-primary:visited{color:#fff}
+/* Hero */
+.hero{padding:2rem 1rem;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+/* Lists and tables */
+.features li::before{content:"\2022 ";color:var(--gold)}
+.features{list-style:none;padding:0}
+table{border-collapse:collapse;width:100%;background:var(--card)}
+th,td{border:1px solid var(--line);padding:.5rem;text-align:left}
+th{background:var(--gold);color:#2a1a14}
+tbody tr:nth-child(even){background:var(--bg)}
+/* Menu cards */
+.grid{display:grid;grid-template-columns:1fr;gap:1rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:1rem}
+.card h3{margin:.5rem 0 0}
+.card .price{color:var(--red);font-weight:600}
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin:.5rem 0}
+#search{width:100%;padding:.5rem;border:1px solid var(--line);border-radius:6px;font:inherit}
+/* Form */
+form{display:grid;gap:.5rem;max-width:500px}
+input[type="text"],input[type="email"],select,textarea{padding:.5rem;border:1px solid var(--line);border-radius:6px;font:inherit;background:var(--card);color:var(--text)}
+input:focus,select:focus,textarea:focus{outline:3px solid var(--gold)}
+#form-msg.error{color:var(--red)}
+#form-msg.ok{color:green}
+/* Footer */
+.site-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:1rem;border-top:1px solid var(--line)}
