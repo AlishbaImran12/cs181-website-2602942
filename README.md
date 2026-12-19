@@ -23,8 +23,7 @@ Tested in Google Chrome and Opera.
 - Code structure drafted with help from Claude (AI), then reviewed and understood by me.
 
 ## Screenshots
-Desktop, mobile and W3C validator screenshots will be added here.
+![Desktop view](images/desktop.png)
+![Mobile view](images/mobile.png)
+![W3C validator result for index.html](images/validator.jpeg)
 
-## Credits
-Photos downloaded from Pexels (https://www.pexels.com/) and Unsplash (https://unsplash.com/).
- Code structure drafted with help from Claude (AI), then reviewed and understood by me.
