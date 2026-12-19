@@ -51,4 +51,14 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--gold)}
 #form-msg.error{color:var(--red)}
 #form-msg.ok{color:green}
 /* Footer */
-.site-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:1rem;border-top:1px solid var(--line)}
+.site-footer{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;padding:1rem;border-top:1px solid var(--line)}/* Tablet */
+@media (min-width:600px){
+.grid{grid-template-columns:repeat(2,1fr)}
+}
+/* Desktop */
+@media (min-width:900px){
+#menu-btn{display:none}
+.nav{display:flex;flex-basis:auto;align-items:center;gap:1rem}
+.nav ul{flex-direction:row;gap:1rem}
+.grid{grid-template-columns:repeat(3,1fr)}
+}
