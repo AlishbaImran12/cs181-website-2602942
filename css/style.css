@@ -1,0 +1,17 @@
+/* Variables */
+:root{--bg:#fbf6ee;--text:#2a1a14;--red:#b3261e;--gold:#c8902b;--card:#fff;--line:#e4d6c2;}
+body.dark{--bg:#1d1412;--text:#f3e9dc;--red:#e0584f;--gold:#e0b050;--card:#2a1d19;--line:#4a3830;}
+/* Base */
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:"Karla",sans-serif;line-height:1.6;background:var(--bg);color:var(--text)}
+h1,h2,h3,.brand{font-family:"Noto Serif",serif;line-height:1.2}
+h1,h2{color:var(--red)}
+main{padding:1rem;max-width:1000px;margin:0 auto}
+img{max-width:100%;height:auto;border-radius:8px}
+section{margin-bottom:2rem}
+section > p:first-of-type::first-letter{font-size:1.4em;color:var(--gold)}
+/* Links */
+a:link{color:var(--red)}
+a:visited{color:var(--gold)}
+a:hover{text-decoration:underline}
+a:active{color:var(--text)}
