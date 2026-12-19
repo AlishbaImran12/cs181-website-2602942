@@ -72,3 +72,25 @@ if (cards) {
   search.addEventListener("input", render);
   load();
 }
+// Contact form validation
+const form = document.querySelector("#contact-form");
+if (form) {
+  const msg = document.querySelector("#form-msg");
+  form.addEventListener("submit", e => {
+    const name = form.name.value.trim();
+    const email = form.email.value.trim();
+    const guests = form.guests.value;
+    const message = form.message.value.trim();
+    const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (name === "" || guests === "" || message === "" || !emailOk) {
+      e.preventDefault();
+      msg.className = "error";
+      msg.textContent = !emailOk && email !== "" ? "Please enter a valid email address." : "Please fill in every field.";
+      return;
+    }
+    e.preventDefault();
+    msg.className = "ok";
+    msg.textContent = `Thank you, ${name}. We will reply to ${email} soon.`;
+    form.reset();
+  });
+}
