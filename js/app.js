@@ -94,3 +94,16 @@ if (form) {
     form.reset();
   });
 }
+// Quote from a public REST API (optional extra)
+const quote = document.querySelector("#quote");
+if (quote) {
+  (async () => {
+    try {
+      const res = await fetch("https://dummyjson.com/quotes/random");
+      const data = await res.json();
+      quote.textContent = `${data.quote} - ${data.author}`;
+    } catch (err) {
+      quote.textContent = "Good food brings people together.";
+    }
+  })();
+}
