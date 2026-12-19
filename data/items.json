@@ -1,0 +1,9 @@
+[
+{"name":"Kung Pao Chicken","category":"Mains","price":950,"image":"images/kungpao.jpg","description":"Chicken, peanuts and dried chilli."},
+{"name":"Chicken Chow Mein","category":"Noodles","price":750,"image":"images/chowmein.jpg","description":"Stir-fried noodles with vegetables."},
+{"name":"Hot and Sour Soup","category":"Soups","price":450,"image":"images/soup.jpg","description":"Peppery and tangy with egg ribbons."},
+{"name":"Egg Fried Rice","category":"Rice","price":600,"image":"images/rice.jpg","description":"Wok-fired rice with spring onion."},
+{"name":"Vegetable Spring Rolls","category":"Starters","price":400,"image":"images/rolls.jpg","description":"Crisp rolls with sweet chilli dip."},
+{"name":"Sweet and Sour Fish","category":"Mains","price":1100,"image":"images/fish.jpg","description":"Battered fish in a glossy sauce."},
+{"name":"Dumplings","category":"Starters","price":550,"image":"images/dumplings.jpg","description":"Steamed, filled with chicken."}
+]
